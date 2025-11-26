@@ -60,13 +60,8 @@ Write pseudocode for an algorithm that finds the largest number in a list of int
 
 Create a simple flowchart illustrating your logic.
 
-
-
 Identify which ADLC phase this activity belongs to.
 - Design Phase
-
-
-
 
 Extension: Modify your algorithm to also return the position of the largest number.
 
